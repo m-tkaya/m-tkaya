@@ -13,8 +13,8 @@
 | Project | Overview | Stack | Links |
 |---|---|---|---|
 | **OTO•ARA•BUL** | Automotive catalog, Turkish ÖTV/MTV tax simulation, zero-km & second-hand valuation, price alerts, PWA, and Kotlin Android app (**387** brands · **27,965** verified trims) | `Python` `Flask` `SQLite` `Kotlin` `Android` `PWA` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/otoarabul-showcase) · [Live Site](https://otoarabul.com.tr) |
-| **VAKANÜVİS** | Interactive digital history museum & civilizations archive with GeoJSON world atlas, Edge-TTS audio narration, and offline AI curation (**230** states · **15,500+** figures · **6,390+** battles · **3,010+** monuments) | `Python` `Flask` `SQLite` `Leaflet.js` `Edge-TTS` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/vakanuvis-showcase) |
-| **Which Sold More?** | Fast-paced Higher/Lower product sales trivia game with Global & Türkiye modes, Supabase Auth accounts, custom audio engine, and server-authoritative anti-cheat sessions | `React 19` `Vite` `Node.js` `Express 5` `PostgreSQL` `Supabase` | [Architecture Showcase](https://github.com/m-tkaya/which-sold-more-showcase) · [Play Live](https://which-sold-more.vercel.app) |
+| **VAKANÜVİS** | Interactive digital history museum & civilizations archive with GeoJSON world atlas, Edge-TTS audio narration, and offline AI curation (**230+** states · **15,500+** figures · **6,390+** battles · **3,010+** monuments) | `Python` `Flask` `SQLite` `Leaflet.js` `Edge-TTS` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/vakanuvis-showcase) · [Live Site](https://vakanuvis.tr) |
+| **Which Sold More?** | Fast-paced Higher/Lower product sales trivia game with Global & Türkiye modes, Supabase Auth accounts, custom audio engine, and server-authoritative anti-cheat sessions | `React 19` `Vite` `Node.js` `Express 5` `PostgreSQL` `Supabase` | [Architecture Showcase](https://github.com/m-tkaya/which-sold-more-showcase) · [Play Live](https://whichsoldmore.com) |
 
 ---
 
