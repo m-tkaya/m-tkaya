@@ -12,9 +12,9 @@
 
 | Project | Overview | Stack | Links |
 |---|---|---|---|
-| **OTO•ARA•BUL** | Automotive catalog, Turkish ÖTV/MTV tax simulation, zero-km & second-hand valuation, price alerts, PWA, and Kotlin Android app (**387** brands · **27,965** verified trims) | `Python` `Flask` `SQLite` `Kotlin` `Android` `PWA` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/otoarabul-showcase) · [Live Site](https://otoarabul.com.tr) |
-| **VAKANÜVİS** | Interactive digital history museum & civilizations archive with GeoJSON world atlas, Edge-TTS audio narration, and offline AI curation (**230+** states · **15,500+** figures · **6,390+** battles · **3,010+** monuments) | `Python` `Flask` `SQLite` `Leaflet.js` `Edge-TTS` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/vakanuvis-showcase) · [Live Site](https://vakanuvis.tr) |
-| **Which Sold More?** | Fast-paced Higher/Lower product sales trivia game with Global & Türkiye modes, Supabase Auth accounts, custom audio engine, and server-authoritative anti-cheat sessions | `React 19` `Vite` `Node.js` `Express 5` `PostgreSQL` `Supabase` | [Architecture Showcase](https://github.com/m-tkaya/which-sold-more-showcase) · [Play Live](https://whichsoldmore.com) |
+| **OTO•ARA•BUL** | Automotive catalog, Turkish ÖTV/MTV/87.04 tax simulation, zero-km campaigns & second-hand valuation, price alerts, strict CSP/KVKK compliance, PWA, and Kotlin Android app (**387** brands · **28,086** verified trims) | `Python` `Flask` `SQLite` `Kotlin` `Android` `PWA` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/otoarabul-showcase) · [Live Site](https://otoarabul.com.tr) |
+| **VAKANÜVİS** | Interactive digital history museum & civilizations archive with 6,500-year GeoJSON historical borders atlas, zero-RAM SQLite FTS5 search, interactive book reader & silent pacer (**1,100** states · **28,637** figures · **11,472** battles · **9,096** monuments) | `Python` `Flask` `SQLite FTS5` `Leaflet.js` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/vakanuvis-showcase) · [Live Site](https://vakanuvis.tr) |
+| **Which Sold More?** | Fast-paced Higher/Lower product sales trivia game featuring a 3-slot GPU duel conveyor, drag gestures, Global & Türkiye modes, Supabase Auth accounts, custom audio engine, and mandatory `sessionToken` anti-cheat sessions | `React 19` `Vite 8` `Node.js` `Express 5` `PostgreSQL` `Supabase` | [Architecture Showcase](https://github.com/m-tkaya/which-sold-more-showcase) · [Play Live](https://whichsoldmore.com) |
 
 ---
 
@@ -40,6 +40,7 @@
 ### Infrastructure & Deployment
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
