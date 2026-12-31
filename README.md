@@ -1,40 +1,43 @@
-# Hi, I'm `@m-tkaya`
+# Hi, I'm Muhammed Taha Kaya (`@m-tkaya`)
 
-**Full-Stack & Mobile Developer** building production web platforms, automated data & valuation pipelines, and Android companion applications.
+**Computer Engineering Student @ TOBB ETÜ** · **Systems, Full-Stack & Mobile Developer** building Linux profiling tools, database-first web platforms, ML pipelines, and native Kotlin Android applications.
 
-*🇹🇷 Üretim ortamında çalışan web platformları, otomatik veri/değerleme hatları ve Android uygulamaları geliştiren Full-Stack geliştirici. Öne çıkan projelerimin mimari vitrinlerini aşağıda inceleyebilirsiniz.*
+*🇹🇷 TOBB ETÜ Bilgisayar Mühendisliği öğrencisi. Linux/C sistem profilleme araçları, ilişkisel veritabanı odaklı web platformları, makine öğrenmesi hatları ve native Kotlin Android uygulamaları geliştiriyorum. Öne çıkan projelerimin mimari vitrinlerini aşağıda inceleyebilirsiniz.*
 
 ---
 
 ## Featured Projects
 
-> Production source repositories are kept private for commercial and operational confidentiality. Each showcase below details system architecture, verified scale, engineering decisions, and live links where available.
-
 | Project | Overview | Stack | Links |
 |---|---|---|---|
-| **OTO•ARA•BUL** | Automotive catalog, Turkish ÖTV/MTV/87.04 tax simulation, zero-km campaigns & second-hand valuation, price alerts, strict CSP/KVKK compliance, PWA, and Kotlin Android app (**387** brands · **28,086** verified trims) | `Python` `Flask` `SQLite` `Kotlin` `Android` `PWA` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/otoarabul-showcase) · [Live Site](https://otoarabul.com.tr) |
-| **VAKANÜVİS** | Interactive digital history museum & civilizations archive with 6,500-year GeoJSON historical borders atlas, zero-RAM SQLite FTS5 search, interactive book reader & silent pacer (**1,100** states · **28,637** figures · **11,472** battles · **9,096** monuments) | `Python` `Flask` `SQLite FTS5` `Leaflet.js` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/vakanuvis-showcase) · [Live Site](https://vakanuvis.tr) |
-| **Which Sold More?** | Fast-paced Higher/Lower product sales trivia game featuring a 3-slot GPU duel conveyor, drag gestures, Global & Türkiye modes, Supabase Auth accounts, custom audio engine, and mandatory `sessionToken` anti-cheat sessions | `React 19` `Vite 8` `Node.js` `Express 5` `PostgreSQL` `Supabase` | [Architecture Showcase](https://github.com/m-tkaya/which-sold-more-showcase) · [Play Live](https://whichsoldmore.com) |
+| **d-Rift** | Cloud9 × JetBrains Hackathon 2026: ML draft prediction engine trained on **1,697** official matches, native **Kotlin JetBrains IDE plugin**, 10-tool MCP integration, **310** automated tests & Qodana CI | `Python` `TypeScript` `Next.js` `Kotlin` `MCP` | [Repository](https://github.com/m-tkaya/d-Rift) · [Live Demo](https://d-rift.vercel.app) |
+| **CineSkor** | Relational database engine & movie/series analytics platform on **~1.06M-row** BCNF PostgreSQL 17 with ORM-free parameterized raw SQL (`pyodbc`) — verified up to **287×** trigram, **97×** B-tree & **26×** CTE speedups | `Python` `Flask` `PostgreSQL 17` `pyodbc` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/cineskor-showcase) · [Live Site](https://cineskor.com) |
+| **OTO•ARA•BUL** | Automotive catalog, Turkish ÖTV/MTV/87.04 tax simulation, valuation, strict CSP/KVKK compliance, PWA & native Kotlin Android app (**387** brands · **28,086** verified trims) | `Python` `Flask` `SQLite` `Kotlin` `Android` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/otoarabul-showcase) · [Live Site](https://otoarabul.com.tr) |
+| **VAKANÜVİS** | Interactive digital history museum & civilizations archive with 6,500-year GeoJSON borders atlas & zero-RAM SQLite FTS5 search (**1,100** states · **28,637** figures · **11,472** battles) | `Python` `Flask` `SQLite FTS5` `Leaflet.js` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/vakanuvis-showcase) · [Live Site](https://vakanuvis.tr) |
+| **Which Sold More?** | Full-stack Higher/Lower sales trivia game featuring a 3-slot GPU duel conveyor, Global & Türkiye modes, Supabase Auth, and server-authoritative `sessionToken` anti-cheat | `React 19` `Vite` `Node.js` `Express 5` `PostgreSQL` | [Architecture Showcase](https://github.com/m-tkaya/which-sold-more-showcase) · [Play Live](https://whichsoldmore.com) |
 
 ---
 
 ## Core Tech Stack
 
-### Backend & Data
+### Systems & Languages
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+### Backend, Data & Web
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express%205-000000?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black)
-
-### Frontend & Mobile
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
 
 ### Infrastructure & Deployment
@@ -48,4 +51,4 @@
 
 ## Note on Private Repositories
 
-Active production codebases are kept in private repositories for commercial and security reasons. Each featured project above links to a clean architecture showcase (`*-showcase`), and **live demos & full code walkthroughs are available during technical interviews**.
+Systems projects (such as the **Pardus OS C11/PyQt6 kernel bottleneck profiler**) and active production codebases are kept in private repositories for commercial, academic, or security reasons. Each featured closed-source platform links to a clean architecture showcase (`*-showcase`), and **live demos & full code walkthroughs are available during technical interviews**.
