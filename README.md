@@ -10,6 +10,7 @@
 
 | Project | Overview | Stack | Links |
 |---|---|---|---|
+| **Pardus OS Analyzer** | Observer-effect-aware hybrid **C11 + PyQt6** Linux kernel profiler partitioning CPU, D-State disk I/O, run-queue starvation & futex contention via `schedstat`, `PSI` & Polkit-gated `ptrace` (**22/22** tests · **0%** counter-mode overhead) | `C11` `Python` `PyQt6` `Linux` `ptrace` `PSI` | [Architecture Showcase](https://github.com/m-tkaya/pardus-os-analyzer-showcase) |
 | **d-Rift** | Cloud9 × JetBrains Hackathon 2026: ML draft prediction engine trained on **1,697** official matches, native **Kotlin JetBrains IDE plugin**, 10-tool MCP integration, **310** automated tests & Qodana CI | `Python` `TypeScript` `Next.js` `Kotlin` `MCP` | [Repository](https://github.com/m-tkaya/d-Rift) · [Live Demo](https://d-rift.vercel.app) |
 | **CineSkor** | Relational database engine & movie/series analytics platform on **~1.06M-row** BCNF PostgreSQL 17 with ORM-free parameterized raw SQL (`pyodbc`) — verified up to **287×** trigram, **97×** B-tree & **26×** CTE speedups | `Python` `Flask` `PostgreSQL 17` `pyodbc` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/cineskor-showcase) · [Live Site](https://cineskor.com) |
 | **OTO•ARA•BUL** | Automotive catalog, Turkish ÖTV/MTV/87.04 tax simulation, valuation, strict CSP/KVKK compliance, PWA & native Kotlin Android app (**387** brands · **28,086** verified trims) | `Python` `Flask` `SQLite` `Kotlin` `Android` `Docker` | [Architecture Showcase](https://github.com/m-tkaya/otoarabul-showcase) · [Live Site](https://otoarabul.com.tr) |
@@ -51,4 +52,4 @@
 
 ## Note on Private Repositories
 
-Systems projects (such as the **Pardus OS C11/PyQt6 kernel bottleneck profiler**) and active production codebases are kept in private repositories for commercial, academic, or security reasons. Each featured closed-source platform links to a clean architecture showcase (`*-showcase`), and **live demos & full code walkthroughs are available during technical interviews**.
+Active production codebases are kept in private repositories for commercial, academic, or security reasons. Each featured closed-source platform links to a clean architecture showcase (`*-showcase`), and **live demos & full code walkthroughs are available during technical interviews**.
